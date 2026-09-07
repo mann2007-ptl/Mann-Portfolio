@@ -104,15 +104,55 @@
     text-transform: uppercase;
 }
 
-/* ── Socials ── */
-.hero-socials {
+/* ── Hero Actions & Socials ── */
+.center-resume-wrapper {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    pointer-events: auto;
+}
+
+.hero-actions {
     position: absolute;
     bottom: 3rem;
     left: 3rem;
     display: flex;
+    align-items: center;
     gap: 1.5rem;
     z-index: 20;
     pointer-events: auto;
+}
+
+.hero-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1.6rem;
+    border-radius: 50px;
+    background: rgba(212, 175, 55, 0.15);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+.hero-resume-btn:hover {
+    background: var(--accent);
+    color: #020202;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+}
+
+.hero-socials {
+    display: flex;
+    gap: 1rem;
 }
 
 .social-icon {
@@ -176,10 +216,12 @@
         font-size: clamp(3rem, 15vw, 5rem);
     }
     
-    .hero-socials {
+    .hero-actions {
         bottom: 2rem;
         left: 50%;
         transform: translateX(-50%);
+        flex-direction: column;
+        gap: 1rem;
     }
     
     .hero-scroll-indicator {

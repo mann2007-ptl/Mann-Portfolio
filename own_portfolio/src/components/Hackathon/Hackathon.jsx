@@ -68,33 +68,32 @@ const Hackathon = () => {
         },
         {
             id: 3,
-            eventTitle: "Tales Beyond the Tomb",
-            category: "Game Dev Hackathon",
-            year: "2024",
-            summary: "A thrilling adventure game where choices determine your fate.",
+            eventTitle: "HackSprint Hackathon — 3rd Place",
+            category: "Game Dev & AI Hackathon",
+            year: "2026",
+            summary: "Secured 3rd Place at HackSprint Hackathon for innovation, technical execution, and an immersive multiplayer gaming experience.",
             projectName: "Tales Beyond the Tomb",
-            projectDescription: "Created an immersive storytelling experience with engaging mechanics and rich visuals during a game development hackathon.",
-            tags: ["HTML", "CSS", "JavaScript", "Game Design"],
-            github: "https://github.com/mann2007-ptl/tales-beyond-the-tomb",
-            live: "https://mannpatel-tales-beyond-the-tomb.netlify.app/",
+            projectDescription: "Developed a real-time multiplayer horror-mystery game featuring Socket.IO-powered lobbies, live voting, LiveKit voice chat, and Ollama LLM dynamic murder mystery generation across concurrent game lobbies.",
+            tags: ["React 19", "Socket.IO", "LiveKit", "Node.js", "Express.js", "MongoDB", "Ollama LLM"],
+            github: "https://github.com/mann2007-ptl/syntaxsquad",
+            live: "https://tales-beyond-the-tomb-syntax-squad.vercel.app/",
             certificate: talesImg,
             gallery: [talesImg]
         },
         {
             id: 4,
-            eventTitle: "GlobeTrotter",
-            category: "Travel Hackathon",
-            year: "2024",
-            summary: "A travel companion app to discover and plan your next adventure.",
-            projectName: "GlobeTrotter",
-            projectDescription: "A comprehensive travel platform that aggregates destinations, provides itineraries, and allows users to explore world wonders.",
-            tags: ["React.js", "CSS", "REST APIs"],
-            github: "https://github.com/mann2007-ptl/globetrotter",
-            live: "https://mannpatel-globetrotter.netlify.app/",
+            eventTitle: "Odoo Hackathon 2026",
+            category: "Full-Stack Travel Hackathon",
+            year: "2026",
+            summary: "Delivered 100% problem-statement completion at the official Odoo Hackathon with GlobeTrotter.",
+            projectName: "GlobeTrotter — Travel Planner",
+            projectDescription: "Built a multi-city itinerary planning platform meeting 100% of the official Odoo Hackathon problem statement. Features day-wise itinerary builder, expense tracking with automated over-budget alerts, live weather forecasts, real-time currency conversion, and public shareable trip links using MySQL & Sequelize ORM.",
+            tags: ["React 19", "Sequelize ORM", "MySQL", "Node.js", "Express.js", "JWT", "Google OAuth 2.0"],
+            github: "https://github.com/mann2007-ptl/GlobeTrotter-Syntax-Squad",
+            live: "https://globe-trotter-syntax-squad-five.vercel.app/",
             certificate: globetrotterImg,
             gallery: [globetrotterImg]
         }
-
     ], []);
 
     useEffect(() => {

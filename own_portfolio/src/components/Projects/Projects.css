@@ -171,6 +171,14 @@
     letter-spacing: -0.02em;
 }
 
+.project-deck-subtitle {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: rgba(212, 175, 55, 0.85);
+    letter-spacing: 0.05em;
+    margin-top: -0.25rem;
+}
+
 .project-deck-desc {
     font-size: 0.95rem;
     color: var(--text-secondary);

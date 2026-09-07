@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { FaGithub, FaLinkedin, FaYoutube } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { SiLeetcode } from 'react-icons/si';
+import { FiFileText } from 'react-icons/fi';
 import Magnetic from '../Magnetic/Magnetic';
 import './Hero.css';
 
@@ -33,7 +34,7 @@ const Hero = ({ loading }) => {
             { y: '0%', opacity: 1, duration: 1.2, ease: "power3.out" },
             0.2
         )
-        .fromTo('.hero-socials a',
+        .fromTo('.hero-actions',
             { y: 20, opacity: 0 },
             { y: 0, opacity: 1, duration: 0.6, stagger: 0.1, ease: "power2.out" },
             1.0
@@ -85,6 +86,8 @@ const Hero = ({ loading }) => {
         { icon: <FaXTwitter />, href: 'https://x.com/mann_ptl_20', label: 'Twitter' },
     ];
 
+    const resumeUrl = "https://drive.google.com/file/d/1L9B4lu0oojjxq5Fz0qiozFWxS8L_Uzw2/view?usp=sharing";
+
     return (
         <section id="hero" className="hero-section" ref={heroRef}>
             {/* 3D Background */}
@@ -111,20 +114,33 @@ const Hero = ({ loading }) => {
                     </div>
                 </div>
 
-                <div className="hero-socials">
-                    {socialLinks.map((link, i) => (
-                        <Magnetic key={i} strength={30}>
-                            <a
-                                href={link.href}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="social-icon magnetic-wrap"
-                                aria-label={link.label}
-                            >
-                                {link.icon}
-                            </a>
-                        </Magnetic>
-                    ))}
+                <div className="hero-actions">
+                    <Magnetic strength={20}>
+                        <a
+                            href={resumeUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hero-resume-btn magnetic-wrap"
+                        >
+                            <FiFileText /> View Resume
+                        </a>
+                    </Magnetic>
+
+                    <div className="hero-socials">
+                        {socialLinks.map((link, i) => (
+                            <Magnetic key={i} strength={30}>
+                                <a
+                                    href={link.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="social-icon magnetic-wrap"
+                                    aria-label={link.label}
+                                >
+                                    {link.icon}
+                                </a>
+                            </Magnetic>
+                        ))}
+                    </div>
                 </div>
             </div>
 

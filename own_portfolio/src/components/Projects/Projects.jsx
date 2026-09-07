@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { FiGithub, FiExternalLink, FiFolder } from 'react-icons/fi';
+import { FiGithub, FiExternalLink, FiFolder, FiFileText } from 'react-icons/fi';
 import VanillaTilt from 'vanilla-tilt';
 
 import './Projects.css';
@@ -19,20 +19,21 @@ import caiaImg from '../../assets/caia.png';
 gsap.registerPlugin(ScrollTrigger);
 
 const allProjects = [
-    // ─── Original / Impressive Projects First ───
     {
-        title: 'CAIA — System Design',
+        title: 'CAIA — AI System Design Platform',
         category: 'Web Development',
-        tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'System Design'],
-        description: 'A comprehensive system design project showcasing scalable architecture patterns, microservices, and real-time data processing.',
+        tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
+        description: 'An AI-powered system design learning platform with role-based access, user authentication, and a comprehensive API.',
         image: caiaImg,
-        github: 'https://github.com/mann2007-ptl/CAIA',
-        live: '#'
+        github: 'https://github.com/mann2007-ptl/caia_system_design_mann_patel',
+        live: 'https://caia-system-design.vercel.app/',
+        apiDocs: 'https://documenter.getpostman.com/view/50840766/2sBXwmQYQA'
     },
+    // ─── Additional Projects ───
     {
         title: 'KiranaSetu',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
         description: 'A platform designed to empower local Kirana stores by digitizing inventory, ordering, and neighborhood delivery management.',
         image: kiranaSetuImg,
         github: 'https://github.com/mann2007-ptl/KiranaSetu',
@@ -51,7 +52,7 @@ const allProjects = [
     {
         title: 'JioHotstar Clone',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['HTML', 'CSS'],
         description: 'A pixel-perfect, responsive clone of the popular streaming platform JioHotstar with interactive media carousels and smooth UX.',
         image: jioHotstarImg,
         github: 'https://github.com/mann2007-ptl/JioHotstar-clone',
@@ -60,7 +61,7 @@ const allProjects = [
     {
         title: 'Ultimate Ears Web Design',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['HTML', 'CSS'],
         description: 'An immersive product showcase website for Ultimate Ears with high-contrast visuals, dynamic product highlights, and slick animations.',
         image: ultimateEarsImg,
         github: 'https://github.com/mann2007-ptl/ultimateEars',
@@ -69,7 +70,7 @@ const allProjects = [
     {
         title: 'Salomon E-Commerce',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['HTML', 'CSS'],
         description: 'A sleek e-commerce store concept inspired by Salomon outdoor footwear, featuring refined typography and smooth interactions.',
         image: salomonImg,
         github: 'https://github.com/mann2007-ptl/salomon-web-clone',
@@ -78,7 +79,7 @@ const allProjects = [
     {
         title: 'Lacoste Brand Showcase',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['HTML', 'CSS'],
         description: 'A luxury brand landing page for Lacoste emphasizing minimal design, elegant grid spacing, and interactive hero media.',
         image: lacosteImg,
         github: 'https://github.com/mann2007-ptl/lacoste-web-clone',
@@ -87,13 +88,13 @@ const allProjects = [
     {
         title: 'Stanley Brand Store',
         category: 'Web Development',
-        tech: ['HTML', 'CSS', 'JavaScript'],
+        tech: ['HTML', 'CSS'],
         description: 'A dynamic online store for Stanley drinkware featuring rich product cards and smooth hover effects.',
         image: stanleyImg,
         github: 'https://github.com/mann2007-ptl/stanley1913-clone',
         live: 'https://mannpatel-stanley.netlify.app/'
     },
-    // ─── Figma / UI Design Projects Last ───
+    // ─── Figma / UI Design Projects ───
     {
         title: 'CodingGita Clone UI',
         category: 'UI/UX Design',
@@ -194,6 +195,9 @@ const Projects = () => {
                                     <FiFolder className="category-icon" /> {project.category}
                                 </div>
                                 <h3 className="project-deck-title">{project.title}</h3>
+                                {project.subtitle && (
+                                    <div className="project-deck-subtitle">{project.subtitle}</div>
+                                )}
                                 <p className="project-deck-desc">{project.description}</p>
                                 
                                 <div className="project-deck-tech-tags">
@@ -203,14 +207,21 @@ const Projects = () => {
                                 </div>
 
                                 <div className="project-deck-actions">
-                                    {project.github !== '#' && (
+                                    {project.github && project.github !== '#' && (
                                         <a href={project.github} target="_blank" rel="noopener noreferrer" className="deck-btn deck-btn-ghost">
                                             <FiGithub /> Code
                                         </a>
                                     )}
-                                    <a href={project.live} target="_blank" rel="noopener noreferrer" className="deck-btn deck-btn-gold">
-                                        <FiExternalLink /> View Project
-                                    </a>
+                                    {project.apiDocs && (
+                                        <a href={project.apiDocs} target="_blank" rel="noopener noreferrer" className="deck-btn deck-btn-ghost">
+                                            <FiFileText /> API Docs
+                                        </a>
+                                    )}
+                                    {project.live && project.live !== '#' && (
+                                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="deck-btn deck-btn-gold">
+                                            <FiExternalLink /> View Project
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                         </div>
