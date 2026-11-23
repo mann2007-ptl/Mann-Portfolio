@@ -3,12 +3,12 @@ import { Helmet } from 'react-helmet-async';
 import profileImg from '../../assets/photo.jpeg';
 
 export default function SEO({
-    title = 'Mann Patel | Full-Stack Developer Portfolio',
-    description = 'Mann Patel is a Full-Stack Developer skilled in React, Node.js, Express, MongoDB, JavaScript, and modern UI development.',
+    title = 'Mann Patel | Full-Stack Developer & Software Engineer',
+    description = 'Mann Patel is a Full-Stack Software Engineer specializing in Next.js, React, Node.js, Express, MongoDB, Python FastAPI, and scalable cloud systems. Hackathon winner and 217+ DSA problem solver.',
     name = 'Mann Patel',
     type = 'website',
     url = typeof window !== 'undefined' ? window.location.href : 'https://mann-portfolio-six.vercel.app/',
-    keywords = 'Full Stack Developer, MERN Stack Developer, React Developer, Software Engineer, Frontend Engineer'
+    keywords = 'Mann Patel, Full Stack Developer, Software Engineer, Next.js Developer, MERN Stack Developer, Python FastAPI, React, MongoDB, System Design, Internship Portfolio'
 }) {
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://mann-portfolio-six.vercel.app';
     const computedImage = `${origin}${profileImg}`;

@@ -61,7 +61,7 @@ const LeetCode = () => {
                         </div>
                         <Magnetic strength={20}>
                             <a
-                                href="https://leetcode.com/u/mann2007/"
+                                href="https://leetcode.com/u/Mann2006/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="lc-profile-btn magnetic-wrap"

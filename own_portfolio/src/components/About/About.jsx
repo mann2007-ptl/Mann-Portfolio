@@ -25,8 +25,9 @@ const BentoCard = ({ children, className = '', delay = 0 }) => {
 
 const About = () => {
     const techStack = [
-        "React", "Node.js", "Express", "MongoDB", "JavaScript",
-        "HTML", "CSS", "Tailwind", "C++", "Git"
+        "Next.js", "React", "Node.js", "Express", "MongoDB",
+        "Python FastAPI", "Tailwind CSS", "JavaScript", "C++",
+        "MySQL", "Socket.IO", "Git"
     ];
 
     return (
@@ -51,7 +52,7 @@ const About = () => {
                     <BentoCard className="bento-bio" delay={0.2}>
                         <h3 className="bento-heading">About Me</h3>
                         <p className="bento-text">
-                            Computer Engineering student (3rd Semester) specializing in the MERN stack, React Native, and Next.js. I build full-stack, production-style web applications with strong fundamentals in Data Structures & Algorithms and Database Management Systems (MySQL), backed by real hackathon experience and a track record of shipping working products under tight deadlines.
+                            Computer Engineering undergraduate specializing in Full-Stack Web Development, Next.js, and modern distributed systems. Proven track record of shipping production-style applications and winning podium finishes at national-level hackathons. Solved 217+ algorithmic challenges on LeetCode with rigorous foundations in Data Structures, Algorithms, System Design, and Relational/NoSQL databases.
                         </p>
                     </BentoCard>
                     
@@ -59,9 +60,9 @@ const About = () => {
                     <BentoCard className="bento-focus" delay={0.3}>
                         <h4 className="bento-subheading">Current Focus</h4>
                         <ul className="focus-list">
-                            <li>Full-Stack Web Development</li>
-                            <li>UI/UX Design & Prototyping</li>
-                            <li>Data Structures & Algorithms</li>
+                            <li>Full-Stack & Next.js Architecture</li>
+                            <li>Real-Time Systems & AI Integrations</li>
+                            <li>Data Structures & Algorithms (217+ Solved)</li>
                         </ul>
                     </BentoCard>
 

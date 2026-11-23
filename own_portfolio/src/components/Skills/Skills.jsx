@@ -8,7 +8,7 @@ import {
 import {
     SiTailwindcss, SiMongodb, SiFirebase, SiCplusplus, SiC,
     SiPostman, SiVercel, SiNetlify, SiTypescript, SiExpress,
-    SiMongoose, SiMysql, SiNextdotjs
+    SiMongoose, SiMysql, SiNextdotjs, SiFastapi, SiPython, SiSocketdotio
 } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
 import ScrollReveal from '../ScrollReveal/ScrollReveal';
@@ -21,14 +21,17 @@ const Skills = () => {
 
     const skills = [
         { name: 'React.js', icon: <FaReact />, color: '#61DAFB' },
-        { name: 'React Native', icon: <FaReact />, color: '#00B4D8' },
         { name: 'Next.js', icon: <SiNextdotjs />, color: '#ffffff' },
+        { name: 'React Native', icon: <FaReact />, color: '#00B4D8' },
+        { name: 'Python', icon: <SiPython />, color: '#3776AB' },
+        { name: 'FastAPI', icon: <SiFastapi />, color: '#009688' },
         { name: 'JavaScript', icon: <FaJs />, color: '#F7DF1E' },
         { name: 'HTML5', icon: <FaHtml5 />, color: '#E34F26' },
         { name: 'CSS3', icon: <FaCss3Alt />, color: '#1572B6' },
         { name: 'Tailwind CSS', icon: <SiTailwindcss />, color: '#06B6D4' },
         { name: 'Node.js', icon: <FaNodeJs />, color: '#339933' },
         { name: 'Express.js', icon: <SiExpress />, color: '#ffffff' },
+        { name: 'Socket.IO', icon: <SiSocketdotio />, color: '#010101' },
         { name: 'MongoDB', icon: <SiMongodb />, color: '#47A248' },
         { name: 'Mongoose', icon: <SiMongoose />, color: '#880000' },
         { name: 'MySQL', icon: <SiMysql />, color: '#4479A1' },
