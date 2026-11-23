@@ -86,7 +86,7 @@ const Hero = ({ loading }) => {
         { icon: <FaXTwitter />, href: 'https://x.com/mann_ptl_20', label: 'Twitter' },
     ];
 
-    const resumeUrl = "https://drive.google.com/file/d/1L9B4lu0oojjxq5Fz0qiozFWxS8L_Uzw2/view?usp=sharing";
+    const resumeUrl = "https://drive.google.com/file/d/1WS2u60CVMfmB7IVtG20JSYT4QdAcSeE8/view?usp=sharing";
 
     return (
         <section id="hero" className="hero-section" ref={heroRef}>
