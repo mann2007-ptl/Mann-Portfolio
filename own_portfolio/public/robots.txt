@@ -1,10 +1,6 @@
-# robots.txt for Mann Patel Portfolio
-# Allow all crawlers access to the entire site
-
+# robots.txt for Mann Patel Portfolio (https://mannpatel.cv/)
 User-agent: *
 Allow: /
 
-# Sitemap location
-# TODO: Replace "https://example.com" with your actual production domain
-
-Sitemap: https://mann-portfolio-six.vercel.app/sitemap.xml
+# Primary Sitemap
+Sitemap: https://mannpatel.cv/sitemap.xml

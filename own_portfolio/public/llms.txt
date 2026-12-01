@@ -1,0 +1,19 @@
+# Mann Patel — Full-Stack Software Engineer
+Primary Portfolio: https://mannpatel.cv/
+Backup Mirror: https://mann-portfolio-six.vercel.app/
+Resume: https://mannpatel.cv/resume
+GitHub: https://github.com/mann2007-ptl
+LinkedIn: https://www.linkedin.com/in/mann-patel-839b33399
+LeetCode: https://leetcode.com/u/Mann2006/ (217+ problems solved)
+Email: patelmann673@gmail.com
+
+## About
+Computer Engineering undergraduate at Swaminarayan University (2025–Present) specializing in Next.js, React, Node.js, Express, MongoDB, MySQL, Python FastAPI, and real-time systems.
+
+## Flagship Projects
+- Kisan Dost (AI AgriTech Platform, VentureHack 2026 Finalist): https://venturehack.vercel.app/
+- Tales Beyond the Tomb (3rd Place, HackSprint 2026): https://tales-beyond-the-tomb-syntax-squad.vercel.app/
+- GlobeTrotter (100% Completion, Odoo Hackathon 2026): https://globe-trotter-syntax-squad-five.vercel.app/
+- StudentXchange (Next.js 15 Campus Marketplace): https://student-xchange-nextjs-project.vercel.app/
+- KiranaSetu (Smart Store Inventory & POS SaaS): https://kirana-setu-project.vercel.app/
+- CAIA (AI System Design Learning Platform): https://caia-system-design.vercel.app/

@@ -8,7 +8,8 @@ The goal of this portfolio is to present my work in a clean, modern, and profess
 ---
 
 ## 🚀 Live Website
-🔗 https://mann-portfolio-six.vercel.app/
+🔗 Primary: https://mannpatel.cv/
+🔗 Backup Mirror: https://mann-portfolio-six.vercel.app/
 
 ---
 
@@ -140,7 +141,8 @@ The project is deployed using **Vercel** for fast and reliable hosting.
 
 ## 📬 Contact
 
-- Portfolio: https://mann-portfolio-six.vercel.app/
+- Portfolio: https://mannpatel.cv/
+- Backup Mirror: https://mann-portfolio-six.vercel.app/
 - GitHub: https://github.com/mann2007-ptl
 
 ---

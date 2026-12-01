@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://mann-portfolio-six.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Live%20Portfolio-Visit-blue?style=for-the-badge" />
+  <a href="https://mannpatel.cv/">
+    <img src="https://img.shields.io/badge/🌐 Live%20Portfolio-mannpatel.cv-blue?style=for-the-badge" />
   </a>
   <a href="https://github.com/mann2007-ptl">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
@@ -164,7 +164,7 @@ UI/UX design principles
 Clean code practices
 📬 Contact
 📧 Email: patelmann673@gmail.com
-🌐 Portfolio: https://mann-portfolio-six.vercel.app/
+🌐 Portfolio: https://mannpatel.cv/ (Backup: https://mann-portfolio-six.vercel.app/)
 💻 GitHub: https://github.com/mann2007-ptl
 ⭐ Support
 

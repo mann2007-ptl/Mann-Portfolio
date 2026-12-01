@@ -1,56 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Primary Domain: https://mannpatel.cv/ | Backup Vercel Mirror: https://mann-portfolio-six.vercel.app/ -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/</loc>
-    <lastmod>2026-04-11</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://mannpatel.cv/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/about</loc>
-    <lastmod>2026-04-11</lastmod>
+    <loc>https://mannpatel.cv/about</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/skills</loc>
-    <lastmod>2026-04-11</lastmod>
+    <loc>https://mannpatel.cv/skills</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/projects</loc>
-    <lastmod>2026-04-11</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://mannpatel.cv/projects</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/hackathon</loc>
-    <lastmod>2026-04-11</lastmod>
+    <loc>https://mannpatel.cv/hackathon</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mannpatel.cv/certificates</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/certificates</loc>
-    <lastmod>2026-04-11</lastmod>
+    <loc>https://mannpatel.cv/github</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mannpatel.cv/leetcode</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mannpatel.cv/education</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mann-portfolio-six.vercel.app/leetcode</loc>
-    <lastmod>2026-04-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mann-portfolio-six.vercel.app/education</loc>
-    <lastmod>2026-04-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mann-portfolio-six.vercel.app/contact</loc>
-    <lastmod>2026-04-11</lastmod>
+    <loc>https://mannpatel.cv/contact</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
